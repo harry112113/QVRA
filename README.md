@@ -26,7 +26,7 @@ Our vision is to bring together next-generation security concepts and real-world
 Join us as we build the future of QUANTIVORA.
 
 **Website:** Coming Soon  
-**X (Twitter):** Coming Soon  
+**X (Twitter):**  https://x.com/xfynnn6_o
 **Telegram:** Coming Soon
 
 ---
